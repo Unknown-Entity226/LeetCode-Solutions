@@ -37,10 +37,10 @@ Each solution includes:
 - Language: Python 3.x
 
 ## Progress
-- Total Problems Solved: 318
-- Easy: 181
-- Medium: 126
-- Hard: 11
+- Total Problems Solved: 366
+- Easy: 201
+- Medium: 151
+- Hard: 12
 
 ## Author
 Maintained by **Aarav Gupta**  
