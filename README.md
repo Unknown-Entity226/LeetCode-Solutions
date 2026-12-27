@@ -37,9 +37,9 @@ Each solution includes:
 - Language: Python 3.x
 
 ## Progress
-- Total Problems Solved: 366
-- Easy: 201
-- Medium: 151
+- Total Problems Solved: 377
+- Easy: 210
+- Medium: 155
 - Hard: 12
 
 ## Author
